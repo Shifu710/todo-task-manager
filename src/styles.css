@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+.task-list-enter-active,
+.task-list-leave-active {
+  transition: all 180ms ease;
+}
+
+.task-list-enter-from,
+.task-list-leave-to {
+  transform: translateY(8px);
+  opacity: 0;
+}
+
+.task-list-move {
+  transition: transform 180ms ease;
+}
+
+.el-table .completed-row td {
+  color: #94a3b8;
+}
+
+.el-table .overdue-row td {
+  background: #fff1f2;
+}
+
+.dark .el-table .overdue-row td {
+  background: rgba(127, 29, 29, 0.2);
+}
